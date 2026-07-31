@@ -1,2 +1,4 @@
-# Proyecto
-CURSO
+# Ciencia de Datos
+Proyecto
+
+Nombre: Yarely 
